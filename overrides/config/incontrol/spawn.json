@@ -33,7 +33,7 @@
             "minecraft:resistance,20000000,2",
             "rustic:magic_resistance,20000000,0"
         ],
-        "healthadd": 5000,
+        "healthadd": 3000,
         "onjoin": true
     },
     {
@@ -257,6 +257,42 @@
         "result": "deny"
     },
     {
+        "mob": "ancientspellcraft:wizardmerchant",
+        "mincount": {
+            "amount": 3,
+            "mob": "ancientspellcraft:wizardmerchant",
+            "perplayer": true
+        },
+        "result": "deny"
+    },
+    {
+        "mob": "minecraft:zombie_horse",
+        "mincount": {
+            "amount": 2,
+            "mob": "minecraft:zombie_horse",
+            "perplayer": true
+        },
+        "result": "deny"
+    },
+    {
+        "mob": "minecraft:skeleton_horse",
+        "mincount": {
+            "amount": 2,
+            "mob": "minecraft:skeleton_horse",
+            "perplayer": true
+        },
+        "result": "deny"
+    },
+    {
+        "mob": "ancientbeasts:fire_elemental",
+        "mincount": {
+            "amount": 1,
+            "mob": "ancientbeasts:fire_elemental",
+            "perplayer": true
+        },
+        "result": "deny"
+    },
+    {
         "mob": "ancientbeasts:fire_elemental",
         "potion": [
             "minecraft:strength,20000000,2",
@@ -265,7 +301,7 @@
             "rustic:magic_resistance,20000000,0",
             "ancientbeasts:fire_frenzy,20000000,0"
         ],
-        "healthadd": 5000,
+        "healthadd": 3000,
         "onjoin": true
     }
 ]

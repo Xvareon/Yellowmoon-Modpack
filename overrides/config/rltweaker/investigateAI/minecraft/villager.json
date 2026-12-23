@@ -16,8 +16,7 @@
       "callForHelpEntries": [
         {
           "entityNames": [
-            "lycanitesmobs:aegis",
-			"minecraft:villager_golem"
+			      "minecraft:villager_golem"
           ],
           "verticalRange": 8.0,
           "horizontalRange": 16.0,

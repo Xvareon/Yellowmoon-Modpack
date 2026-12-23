@@ -246,7 +246,7 @@ recipes.addShapeless("warpScroll",<waystones:warp_scroll>*2,[<minecraft:paper>,<
 recipes.addShaped("noviceWand",<ebwizardry:magic_wand>,[
     [null,null,<ebwizardry:magic_crystal:0>],
     [null,<ore:stickWood>,null],
-    [<biomesoplenty:gem:6>|<iceandfire:sapphire_gem>,null,null]
+    [<biomesoplenty:gem:7>|<mod_lavacow:ancient_amber>|<fossil:amber>|<aether_legacy:golden_amber>,null,null]
 ]);
 
 recipes.addShaped("noviceWandFire",<ebwizardry:novice_fire_wand>,[
@@ -258,13 +258,13 @@ recipes.addShaped("noviceWandFire",<ebwizardry:novice_fire_wand>,[
 recipes.addShaped("noviceWandIce",<ebwizardry:novice_ice_wand>,[
     [null,null,<ebwizardry:magic_crystal:2>],
     [null,<ore:stickWood>,null],
-    [<biomesoplenty:gem:4>,null,null]
+    [<biomesoplenty:gem:6>|<iceandfire:sapphire_gem>,null,null]
 ]);
 
 recipes.addShaped("noviceWandLightning",<ebwizardry:novice_lightning_wand>,[
     [null,null,<ebwizardry:magic_crystal:3>],
     [null,<ore:stickWood>,null],
-    [<biomesoplenty:gem:3>,null,null]
+    [<biomesoplenty:gem:4>,null,null]
 ]);
 
 recipes.addShaped("noviceWandNecromancy",<ebwizardry:novice_necromancy_wand>,[
@@ -288,7 +288,7 @@ recipes.addShaped("noviceWandSorcery",<ebwizardry:novice_sorcery_wand>,[
 recipes.addShaped("noviceWandHealing",<ebwizardry:novice_healing_wand>,[
     [null,null,<ebwizardry:magic_crystal:7>],
     [null,<ore:stickWood>,null],
-    [<biomesoplenty:gem:7>|<mod_lavacow:ancient_amber>|<fossil:amber>,null,null]
+    [<biomesoplenty:gem:3>,null,null]
 ]);
 
 recipes.addShaped("heavyLeatherHelmet",<toroquest:toro_armor_helmet>,[
@@ -381,7 +381,6 @@ recipes.addShaped("snorkle",<artifacts:snorkel>,[
 recipes.addShapeless("silverBlockToIngot",<iceandfire:silver_ingot>*9,[<dungeontactics:silver_block>]);
 recipes.addShapeless("silverDTToSilverIAF",<dungeontactics:silver_ingot>*1,[<iceandfire:silver_ingot>]);
 recipes.addShapeless("silverIAFToSilverDT",<iceandfire:silver_ingot>*1,[<dungeontactics:silver_ingot>]);
-
 
 recipes.addShaped("steelNuggetsToIngot",<ancientwarfare:steel_ingot>,[
     [<dungeontactics:steel_nugget>,<dungeontactics:steel_nugget>,<dungeontactics:steel_nugget>],
@@ -829,8 +828,6 @@ recipes.addShaped("goldenHeart",<mod_lavacow:goldenheart>*1,[
 
 recipes.addShapeless("cockatriceSkullToWitherBone",<iceandfire:witherbone>*4,[<iceandfire:cockatrice_skull>]);
 
-recipes.addShapeless("chargedEmerald",<charm:charged_emerald>*1,[<minecraft:emerald>,<ebwizardry:magic_crystal:3>]);
-
 recipes.addShapeless("fireDragonStew",<iceandfire:fire_stew>*1,[<mod_lavacow:moltenbeef>,<iceandfire:fire_lily>,<minecraft:bowl>,<ebwizardry:magic_crystal:1>]);
 recipes.addShapeless("frostDragonStew",<iceandfire:frost_stew>*1,[<fossil:iced_meat>,<iceandfire:frost_lily>,<minecraft:bowl>,<ebwizardry:magic_crystal:2>]);
 recipes.addShapeless("lightningDragonStew",<iceandfire:lightning_stew>*1,[<charm:charged_emerald>,<iceandfire:lightning_lily>,<minecraft:bowl>,<ebwizardry:magic_crystal:3>]);
@@ -1267,6 +1264,12 @@ recipes.addShaped("storageKabel",<storagenetwork:kabel>*2,[
     [null,<iceandfire:copper_ingot>,null]
 ]);
 
+recipes.addShaped("storageKabel1",<storagenetwork:kabel>*2,[
+    [null,<iceandfire:silver_ingot>,null],
+    [<iceandfire:copper_ingot>,null,<iceandfire:copper_ingot>],
+    [null,<iceandfire:silver_ingot>,null]
+]);
+
 recipes.addShaped("storageSimpleKabel",<storagenetwork:simple_kabel>*2,[
     [null,<storagenetwork:kabel>,null],
     [<storagenetwork:kabel>,null,<storagenetwork:kabel>],
@@ -1376,7 +1379,7 @@ recipes.addShapeless("carpetToGreenWool",<minecraft:wool:13>*2,[<minecraft:carpe
 recipes.addShapeless("carpetToRedWool",<minecraft:wool:14>*2,[<minecraft:carpet:14>,<minecraft:carpet:14>,<minecraft:carpet:14>]);
 recipes.addShapeless("carpetToBlackWool",<minecraft:wool:15>*2,[<minecraft:carpet:15>,<minecraft:carpet:15>,<minecraft:carpet:15>]);
 
-recipes.addShapeless("candyCane",<aether_legacy:candy_cane>*4,[<aether_legacy:candy_cane_sword>]);
+recipes.addShapeless("candyCane",<aether_legacy:candy_cane>*4,[<aether_legacy:candy_cane_sword:*>]);
 
 recipes.addShaped("twilightLeafPile",<twilightforest:twilight_plant:9>*6,[
     [<twilightforest:twilight_leaves:0>|<twilightforest:twilight_leaves:1>|<twilightforest:twilight_leaves:2>|<twilightforest:twilight_leaves:3>,<twilightforest:twilight_leaves:0>|<twilightforest:twilight_leaves:1>|<twilightforest:twilight_leaves:2>|<twilightforest:twilight_leaves:3>,<twilightforest:twilight_leaves:0>|<twilightforest:twilight_leaves:1>|<twilightforest:twilight_leaves:2>|<twilightforest:twilight_leaves:3>]
@@ -1413,5 +1416,41 @@ recipes.addShaped("ghostjellyViaBeastEctoplasm",<mod_lavacow:ghostjelly>,[
     [<minecraft:bowl>,<mod_lavacow:moltenpan>|<mod_lavacow:soulforged_pan>],
     [<ancientbeasts:ectoplasm>,<mod_lavacow:glowshroom>]
 ]);
+
+recipes.addShaped("desertBioluminescence",<iceandfire:myrmex_desert_biolight>*2,[
+    [<iceandfire:myrmex_desert_resin>],
+    [<iceandfire:myrmex_desert_resin>]
+]);
+
+recipes.addShaped("jungleBioluminescence",<iceandfire:myrmex_jungle_biolight>*2,[
+    [<iceandfire:myrmex_jungle_resin>],
+    [<iceandfire:myrmex_jungle_resin>]
+]);
+
+recipes.addShapeless("redCape",<minecraft:wool:14>,[<aether_legacy:red_cape>]);
+recipes.addShapeless("blueCape",<minecraft:wool:11>,[<aether_legacy:blue_cape>]);
+recipes.addShapeless("yellowCape",<minecraft:wool:4>,[<aether_legacy:yellow_cape>]);
+recipes.addShapeless("whiteCape",<minecraft:wool:0>,[<aether_legacy:white_cape>]);
+
+recipes.addShapeless("swetCapeToSpectralSilt",<bountifulbaubles:spectralsilt>,[<bountifulbaubles:disintegrationtablet>,<aether_legacy:swet_cape>]);
+recipes.addShapeless("invisibilityCapeToSpectralSilt",<bountifulbaubles:spectralsilt>,[<bountifulbaubles:disintegrationtablet>,<aether_legacy:invisibility_cape>]);
+recipes.addShapeless("agilityCapeToSpectralSilt",<bountifulbaubles:spectralsilt>,[<bountifulbaubles:disintegrationtablet>,<aether_legacy:agility_cape>]);
+
+recipes.addShaped("woodToCopperColossal",<colossalchests:chest_wall:1>*2,[
+    [<mod_lavacow:moltenpan>,<colossalchests:chest_wall:0>],
+    [<colossalchests:chest_wall:0>]
+]);
+
+recipes.addShaped("woodToSilverColossal",<colossalchests:chest_wall:3>*2,[
+    [<mod_lavacow:soulforged_pan>,<colossalchests:chest_wall:0>],
+    [<colossalchests:chest_wall:0>]
+]);
+
+recipes.addShapeless("blockToBricks",<minecraft:brick>*4,[<minecraft:brick_block>]);
+
+recipes.addShapeless("magmaToMagmaChunk",<simpledifficulty:magma_chunk>*4,[<minecraft:magma>]);
+
+recipes.addShapeless("stoneToCobbleStoneMoltenPan",<minecraft:cobblestone>,[<mod_lavacow:moltenpan>,<minecraft:stone:*>]);
+recipes.addShapeless("stoneToCobbleStoneSoulPan",<minecraft:cobblestone>,[<mod_lavacow:soulforged_pan>,<minecraft:stone:*>]);
 
 print("Script modifiedRecipes ending!");

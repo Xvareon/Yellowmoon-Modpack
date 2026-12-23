@@ -1,14 +1,44 @@
-Version 7.8 - Rebalancing Update
+Version 8.0
 
+=== PREVIOUS WORLDS ARE INCOMPATIBLE ===
+
+- Replaced Corpse mod with Gravestone mod (Sad change but corpse was too buggy)
+- Added Recurrent Complex (TONS of NEW structures!, also cleaned them so they don't cause lag)
 - Added Pigstep
-- Updated Beast Slayer
+- Added Trash Slot mod and disabled Quark's Trash button
+- Added Just Enough Harvestcraft
+- Updated Ice and Fire
+- Updated Amphithere mod
+- Updated Oceanic Expanse
+- Updated Beast Slayer (fixes many crashes and bugs)
+- Updated Electroblob's Wizardry
+- Updated Recurrent Complex
+- Updated The Hordes
+- Updated Beastslayer
+- Updated Atlaslib
+- Spellbooks, tomes, and runic plates are now stackable up to 64 (from 16)
 - Updated Ancientspellcraft, fixing the creeper and many other bugs
 - Updated Fish's Undead Rising, fixing many issues with mobs
-- Updated Vintage Fix, fixing many issues as well
+- Updated Vintage Fix and Fermiumbooter, fixing many issues as well
 - Updated Simple Voice Chat
+- Updated Fluidlogged API
+- Disabled nonSourceFluidlogging as it was causing issues with builds
+- Updated Redcore, fixes some texture bugs with AW2 and possibly other GUI menus
+- Updated resourcepacks
+- Lowered maximum health of ALL mobs (5000 -> 3000)
+- Disabled Rltweaker's ancient tome tweak as it was limiting the maximum enchantment of items
 - Reduced extra attack height and width in better combat again to avoid unwanted and accidental mob hits
 - Added recipe for Swamp Oak and Blossoming Leaf carpets
 - Added recipe for turning wool carpets back to wool blocks
+- Reenabled Wizard Merchant spawns but limited them
+- Rebalanced wizard currency
+- Added AI to giants and made them hostile to players. They have a small chance of spawning in horde waves
+- Giant Zombies from Ancientbeasts, Mutant Zombies, and Grave Titans now also have a small chance to spawn in hordes
+- Nerfed natural spawnrate of ancientbeast giants
+- Increased Skeleton Mage spawnrate
+- Lowered Ghoul spawnrate
+- Lowered Nether Hound spawnrate
+- Lowered Sheepmen spawnrate
 - Disabled Charm's SpectreHaunting as it was causing crashes
 - Removed guaranteed drowning potion from witches (it was too OP, the curse potion can still give it to you but that would be RNG so its fair)
 - Slightly lowered difficulty curve for mobs.
@@ -17,11 +47,17 @@ Version 7.8 - Rebalancing Update
 - Added Dungeon Tactic charms to items that can be put into the toolbelt
 - Removed iron ingot from framed glass recipe
 - Tweaked recipe of plaster and bandage recipe to be more lenient
+- Lampreys and Swarmers now hate each other
+- A lot of mobs are now hostile to zombie and skeleton horses
+- Zombie horses are not afraid of zombies anymore
 - Added Summon Valkyrie and Summon Fire Minions spells
 - Added ability to craft candy canes using candy cane sword
 - Lowered chance of various items to drop in intestine loot table
 - Added a ton of new items to intestine, raven, and seagull loot table
 - Nerfed frost stash fox spawnrate
+- Increased XP Jar maximum threshold
+- Added more scrolls that the Crown of The Merchant King Artefact king supports
+- Spell scrolls are now smeltable into crystal shards
 - Fixed FermiumASM culling arcane lock rendering
 - Added recipe for Twilight Forest leaf pile
 - Suspicious Soups with the same effects will now stack
@@ -30,11 +66,12 @@ Version 7.8 - Rebalancing Update
 - Music discs from Charm, F&A, Betweenlands, and Better Animals plus are now stackable too
 - The Maze Breaker is now smeltable into diamonds
 - Adjusted spawnrate of aquatic dinosaurs
+- Crafting tables can now be put inside toolbelts
 - Dungeon Tactics special flowers and traps can now be equipped in the toolbelt
-- Disabled Player Head dropping when not killed by players or charged creepers
 - Added Silver, Copper, Steel, and Mithril to roguelike dungeon loot
 - Added interchangeable recipe for steel ingots just like silver
 - Changed recipe of spark bomb and frost bomb to use cheaper materials instead of elemental magic crystals
+- Removed dungeon tactics silver block recipe and added recipe for turning it back to ice and fire silver ingot instead
 - Increased stacksize of dungeon tactics loot bags
 - Disabled bubble columns from aqua acrobatics as they are causing crashes
 - Added VARIOUS (Pam's included) entries to list of items that can be composted by charm's composter
@@ -44,45 +81,58 @@ Version 7.8 - Rebalancing Update
 - Added more ectoplasm recipes for compatibility
 - Added more recipe use for ore:stickWood
 - Added more recipes to plasters
+- Added more furnace recipes (those AW2 coins can now be smelted), but they need to be stacked, and so much more! If you think it can yield materials, smelt it!
+- Added myrmex biolight recipes
+- Disabled Vintagefix's mixin.dynamic_resources as it was causing some texture issues
+- Lowered minimum distance of battletowers (from 1000 -> 800)
+- Removed Charged Emerald recipe
 - Added more tips
 - Added more Zombie Player names
-
-Version 7.7
-
-- Added RlTweaker2 0.6.8 (Lots of bug fixes, witch buffs, and Investigative AI!)
-- Updated Simple Voice Chat
-- Updated AtlasLib
-- Removed hordes zombie player in horde waves since its causing exceptions
-- Disabled automatic ping on death
-- Added buffer for HP and Hunger when being revived
-- Slightly lowered badger and lamprey spawnrate
-- Battletower underground chance from 40 -> 30
-- Enabled Sticky Infernals
-
-Version 7.6
-
-- Increased the ceiling of melee and projectile damage and movementspeed of mobs
-
-Version 7.5 - Enchantment Update
-
-- Add the 4 Unique Enchantment mods
-- Added a specific version of Rad Enchants that does not crash with Betweenlands
-- Adjusted difficulty scaling
-- Buffed Fire Elemental by making it always an infernal and a champion. Also Added it to special AI enhanced list to make the fight more entertaining
-- Fire Elementals will now always have the Fire Frenzy buff
-- Fire Elementals are now guaranteed to have cinder and molten affixes. It will never have arctic.
-- Dread Queen is now guaranteed to have arctic affix
-- Nerfed Skeleton King summons, they were too many
-- Lowered cooldown for fire frenzy in Fiery armor set
-- Added bonus attack damage for Bull/Warmonger armor set
-- Adjusted Copper armor set
-- Renamed some set bonuses
-- Tweaked Back Pergamine recipe
-- Tweaked recipe of waystones and magic mirrors
-- Some animals, dinosaurs, boss, and dragons will now attack rogues
-- Lowered potion buffs of some bosses and dragons
-- Adjusted valkyries, they were too OP
-- Added some inventory GUIs to quark's inventory action buttons
-- Disabled RMB mouse tweak as it was causing problems
-- Increased Disenchanting damage to items from 300 -> 500
-- Added more tips
+- Added more champion names
+- Player Heads dropping is now at 10% chance instead of 100% of the time
+- Toroquest shopkeeper villagers will now trade coin stacks
+- Oceanic Expanse pearls can now be sold for emeralds
+- Buffed Notch Hammer
+- Disenchanter Damage has been reduced to (500 -> 300)
+- Spartan weapon attackspeed buffs! these are automatically decreased by 1 for better combat's balancing (this was already present in previous updates), so buffing them here is still a net positive
+-- Buffed warhammer damage (+2) and nerfed scythe damage (-2)
+-- Buffed katana scaling damage (1.0 -> 1.75) but lowered base damage (7.0 -> 1.25)
+-- Buffed quarter staff base damage (6.0 -> 6.75) and scaling (1.0 -> 1.25)
+-- Buffed longsword attackspeed (1.2 -> 1.3)
+-- Buffed lance attackspeed (1.0 -> 1.2)
+-- Buffed mace attackspeed (1.4 -> 1.5)
+-- Buffed warhammer attackspeed (1.1 -> 1.2)
+-- Buffed hammer attackspeed (1.0 -> 1.1)
+- Increased crit rate of some swords to align with gravitite sword
+- Lightning no longer destroys items
+- Bone Sword can now damage bosses again but reduced its maximum damage cap (75 -> 50)
+- Decreased durability decline rate of Golden Heart (50% -> 33% per tick) and allowed it to be repaired by Ducttape but lowered its durability (3000 -> 2000)
+- Added some more items that can be ducttaped
+- Fire Dragon breath can now damage fire immune entities
+- Added more mobs to the list that can spawn with a ptera
+- Dragon Bone is now stackable up to 64
+- Buffed Ebwiz NPC Damage scaling from 2.0 -> 3.0
+- Lowered cooldown of Counter Spell (140 -> 40), increased its mana cost (80 -> 100), and lowered charge up (10 -> 1)
+- Fixed an xp bug with the smelting enchantment
+- Switched up some novice wand recipes
+- Ice and Fire and Ender dragon breaths are now stackable to 64 and can be put in a toolbelt
+- Enchanted Books and Ancient Tomes can now be smelted back to books
+- Ramped up quark variant stone spawnrates (so we don't just get plain stones everytime we go caving)
+- Added additional recipes for turning wood colossal chests into copper and silver
+- Added recipe for turning stone to cobblestone
+- More fine tuning for mob spawnrates
+- Removed ancient beast tribe mobs from spawning in roguelike dungeon spawners
+- Removed Dread Queen, Toroquest Mage, and Fire Elemental from possible ptera passengers, they will now instead spawn in some specific structures
+-- Dread Queen will spawn in Dread Castle (yellowmoon exclusive, recurrent complex)
+-- Toroquest Archmage will spawn in Wizard Tower (yellowmoon exclusive, recurrent complex)
+- Removed chance to get Dread Queen Sword from infernals, it can now be obtained in Dread Castles
+-- Fire Elemental will spawn in Temple of Erolith (recurrent complex)
+- Nerfed Kraken Spawnrate
+- Disabled door breaking mechanic for Drowned in Rltweaker and SpecialAI
+- Disabled ancientwarfare items being carried via carryon (causes some bugs, so better we disable it)
+- Nerfed Champions growth rate (they were too strong as the levels go by)
+- Configured Essential to prevent some crashes
+-- Fixed crashes with nameplates by disabling the nameplates and icons features
+-- Armor and Cosmetics can now be shown together (previously armor overrides cosmetics)
+-- Disabled discord integration by default
+-- Disabled Optional Telemetry data collection by default

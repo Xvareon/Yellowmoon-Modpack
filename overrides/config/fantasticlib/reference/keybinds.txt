@@ -48,7 +48,6 @@ key.dragon_change_view
 key.fastEquip.desc
 key.spectatorOutlines
 key.next_image
-key.death_history
 key.previous_image
 key.screenshot
 key.smoothCamera
@@ -65,6 +64,7 @@ key.ancientspellcraft.charm_bauble_activate
 key.ancientspellcraft.charm_ring_1_activate
 key.ancientspellcraft.charm_ring_2_activate
 key.ancientspellcraft.open_radial_spell_menu
+key.ancientspellcraft.key_warlock_cast
 key.ancientspellcraft.key_warlock_cast
 
 keybind.category.awCore
@@ -216,6 +216,11 @@ key.toolbelt.category
 key.toolbelt.open
 key.toolbelt.cycle.left
 key.toolbelt.cycle.right
+
+key.categories.trashslot
+key.trashslot.deleteAll
+key.trashslot.delete
+key.trashslot.toggle
 
 UE Keys
 Enchantment Gui

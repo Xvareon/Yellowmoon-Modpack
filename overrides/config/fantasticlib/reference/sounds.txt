@@ -1138,6 +1138,19 @@ ancientbeasts:mosq_gulp
 ancientbeasts:mosq_hurt
 ancientbeasts:mosq_death
 ancientbeasts:giant_growl
+ancientbeasts:succ_xp
+ancientbeasts:succ_liquid
+ancientbeasts:succ_step
+ancientbeasts:earthling_hurt
+ancientbeasts:earthling_death
+ancientbeasts:earthling_idle
+ancientbeasts:gloop_ambient
+ancientbeasts:gloop_hurt
+ancientbeasts:gloop_death
+ancientbeasts:gloop_jump
+ancientbeasts:gloop_inflate
+ancientbeasts:gloop_deflate
+ancientbeasts:gloop_bubble
 camera:take_image
 cqrepoured:item.magic_bell.use
 cqrepoured:item.gun.shoot
@@ -1940,6 +1953,8 @@ ancientspellcraft:spell.extension
 ancientspellcraft:spell.ternary_storm
 ancientspellcraft:spell.arcane_wall
 ancientspellcraft:spell.tome_warp
+ancientspellcraft:spell.mystic_sigil
+ancientspellcraft:spell.preserve_experience
 ancientspellcraft:spell.chaos_orb
 ancientspellcraft:spell.absorb_object
 ancientspellcraft:spell.absorb_artefact
@@ -3265,7 +3280,7 @@ oe:block.coral.place
 oe:block.coral.step
 oe:block.turtle_egg.crack
 oe:block.turtle_egg.egg_break
-oe:block.turtle_egg.fall
+oe:block.turtle_egg.stomp
 oe:block.turtle_egg.hatch
 oe:block.wet_grass.break
 oe:block.wet_grass.fall
@@ -3296,6 +3311,9 @@ oe:entity.drowned.throw
 oe:entity.fish.flop
 oe:entity.fish.swim
 oe:entity.generic.drown_convert
+oe:entity.glow_squid.ambient
+oe:entity.glow_squid.death
+oe:entity.glow_squid.hurt
 oe:entity.lobster.angry
 oe:entity.lobster.death
 oe:entity.lobster.hurt
