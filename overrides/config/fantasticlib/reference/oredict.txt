@@ -169,11 +169,11 @@ blockWoolBrown
 blockWoolGreen
 blockWoolRed
 blockWoolBlack
-tallow
-materialStoneTool
-mushroomAny
 buttonWood
 gemEnderBiotite
+tallow
+mushroomAny
+materialStoneTool
 stoneBasalt
 stoneMarble
 stoneLimestone
@@ -1536,6 +1536,7 @@ gemCrimsonMiddleGem
 gemGreenMiddleGem
 gemLifeCrystal
 gemScabyst
+stonePolished
 trapdoorWood
 bookshelf
 bookshelfOak
@@ -1547,7 +1548,6 @@ bookshelfDarkOak
 blockCandle
 pressurePlateWood
 blockCharcoal
-shardGlass
 stoneBasaltPolished
 stoneMarblePolished
 stoneLimestonePolished
@@ -1557,7 +1557,7 @@ stoneBrimstonePolished
 stonePermafrostPolished
 blockPrismarineElderBrick
 blockPrismarineElderDark
-stonePolished
+shardGlass
 oreJade
 orePetrifiedWood
 oreFossil

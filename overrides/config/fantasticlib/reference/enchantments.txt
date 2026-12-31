@@ -140,10 +140,6 @@ uniquee:endest_reap
 uniquee:grimoire
 uniquee:pestilences_odium
 uniquee:deaths_odium
-ancientbeasts:pulling
-ancientbeasts:hook
-cqrepoured:lightning_protection
-cqrepoured:spectral
 ebwizardry:magic_sword
 ebwizardry:magic_bow
 ebwizardry:flaming_weapon
@@ -151,6 +147,13 @@ ebwizardry:freezing_weapon
 ebwizardry:magic_protection
 ebwizardry:frost_protection
 ebwizardry:shock_protection
+ancientspellcraft:static_charge
+ancientspellcraft:degrade_sword
+ancientspellcraft:degrade_bow
+ancientbeasts:pulling
+ancientbeasts:hook
+cqrepoured:lightning_protection
+cqrepoured:spectral
 mod_lavacow:poisonous
 mod_lavacow:lifesteal
 mod_lavacow:corrosive
@@ -220,9 +223,6 @@ radenchants:gunner
 radenchants:paladin
 simpledifficulty:chilling
 simpledifficulty:heating
-ancientspellcraft:static_charge
-ancientspellcraft:degrade_sword
-ancientspellcraft:degrade_bow
 charm:curse_break
 charm:rusting_curse
 charm:clumsiness_curse

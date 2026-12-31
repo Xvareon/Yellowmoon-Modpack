@@ -16,10 +16,12 @@ Version 8.0
 - Updated The Hordes
 - Updated Beastslayer
 - Updated Atlaslib
+- Removed Gambling Style
 - Spellbooks, tomes, and runic plates are now stackable up to 64 (from 16)
 - Updated Ancientspellcraft, fixing the creeper and many other bugs
 - Updated Fish's Undead Rising, fixing many issues with mobs
-- Updated Vintage Fix and Fermiumbooter, fixing many issues as well
+- Updated Vintage Fix and Fermiumbooter (but locked it to a certain version), fixing many issues as well
+- Updated FermiumASM
 - Updated Simple Voice Chat
 - Updated Fluidlogged API
 - Disabled nonSourceFluidlogging as it was causing issues with builds
@@ -133,6 +135,7 @@ Version 8.0
 - Nerfed Champions growth rate (they were too strong as the levels go by)
 - Configured Essential to prevent some crashes
 -- Fixed crashes with nameplates by disabling the nameplates and icons features
+-- Lowered Succubus Inn spawnrate
 -- Armor and Cosmetics can now be shown together (previously armor overrides cosmetics)
 -- Disabled discord integration by default
 -- Disabled Optional Telemetry data collection by default
