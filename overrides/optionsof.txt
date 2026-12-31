@@ -5,7 +5,7 @@ ofOcclusionFancy:false
 ofSmoothFps:true
 ofSmoothWorld:true
 ofAoLevel:1.0
-ofClouds:0
+ofClouds:3
 ofCloudsHeight:0.0
 ofTrees:0
 ofDroppedItems:0
@@ -29,7 +29,7 @@ ofAnimatedTextures:true
 ofRainSplash:true
 ofLagometer:false
 ofShowFps:true
-ofAutoSaveTicks:4000
+ofAutoSaveTicks:7200
 ofBetterGrass:3
 ofConnectedTextures:2
 ofWeather:true

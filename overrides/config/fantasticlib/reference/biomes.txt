@@ -60,6 +60,7 @@ minecraft:mutated_savanna_rock
 minecraft:mutated_mesa
 minecraft:mutated_mesa_rock
 minecraft:mutated_mesa_clear_rock
+ancientspellcraft:pocket
 biomesoplenty:gravel_beach
 biomesoplenty:white_beach
 biomesoplenty:origin_beach
@@ -133,7 +134,6 @@ biomesoplenty:fungi_forest
 biomesoplenty:phantasmagoric_inferno
 biomesoplenty:undergarden
 biomesoplenty:visceral_heap
-ancientspellcraft:pocket
 erebus:underground_jungle
 erebus:volcanic_desert
 erebus:subterranean_savannah

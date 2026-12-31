@@ -11,7 +11,7 @@
     "tier": 2,
     "color": 16776960,
     "affixes": 2,
-    "growthFactor": 4,
+    "growthFactor": 2,
     "chance": 0.5,
     "potions": ["minecraft:strength;0","minecraft:jump_boost;4","potioncore:archery;1"]
   },
@@ -19,7 +19,7 @@
     "tier": 3,
     "color": 6750207,
     "affixes": 3,
-    "growthFactor": 8,
+    "growthFactor": 3,
     "chance": 0.5,
     "potions": ["minecraft:strength;1","minecraft:jump_boost;4","potioncore:archery;2"]
   },
@@ -27,7 +27,7 @@
     "tier": 4,
     "color": 13382655,
     "affixes": 4,
-    "growthFactor": 12,
+    "growthFactor": 4,
     "chance": 0.5,
     "potions": ["minecraft:strength;1","minecraft:jump_boost;6","potioncore:archery;2","ancientspellcraft:arcane_aegis;0"]
   },
@@ -35,7 +35,7 @@
     "tier": 5,
     "color": 16747520,
     "affixes": 5,
-    "growthFactor": 16,
+    "growthFactor": 5,
     "chance": 0.5,
     "potions": ["minecraft:speed;0","minecraft:strength;2","minecraft:jump_boost;6","minecraft:resistance;0","potioncore:archery;3","ancientspellcraft:arcane_aegis;0","quark:resilience;0"]
   },
@@ -43,7 +43,7 @@
     "tier": 6,
     "color": 16711680,
     "affixes": 6,
-    "growthFactor": 20,
+    "growthFactor": 6,
     "chance": 0.5,
     "potions": ["minecraft:speed;0","minecraft:strength;2","minecraft:jump_boost;8","minecraft:resistance;0","potioncore:archery;3","ancientspellcraft:arcane_aegis;1","quark:resilience;1","ancientspellcraft:growth;0"]
   },
@@ -51,7 +51,7 @@
     "tier": 7,
     "color": 0,
     "affixes": 7,
-    "growthFactor": 24,
+    "growthFactor": 7,
     "chance": 0.5,
     "potions": ["minecraft:speed;1","minecraft:strength;3","minecraft:jump_boost;8","minecraft:resistance;1","potioncore:archery;4","ancientspellcraft:arcane_aegis;1","quark:resilience;2","ancientspellcraft:growth;0","ebwizardry:static_aura;0"]
   },
@@ -59,7 +59,7 @@
     "tier": 8,
     "color": 16777215,
     "affixes": 8,
-    "growthFactor": 28,
+    "growthFactor": 8,
     "chance": 0.5,
     "potions": ["minecraft:speed;1","minecraft:strength;3","minecraft:jump_boost;10","minecraft:resistance;2","potioncore:archery;4","ancientspellcraft:arcane_aegis;2","quark:resilience;3","ancientspellcraft:shrinkage;0","ebwizardry:static_aura;0","ebwizardry:ice_shroud;0"]
   }

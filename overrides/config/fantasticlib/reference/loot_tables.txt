@@ -225,8 +225,8 @@ twilightforest:entities/block_goblin
 mod_lavacow:entities/boneworm
 twilightforest:entities/bighorn_sheep/orange
 ancientwarfare:chests/pirate_provisions
-primitivemobs:entities/special/haunted_tool
 ancientspellcraft:subsets/rare_scrolls
+primitivemobs:entities/special/haunted_tool
 ancientwarfare:entities/undead_archer_elite
 twilightforest:entities/wraith
 ancientwarfare:chests/lumberjack_jungle
@@ -315,6 +315,7 @@ primitivemobs:entities/void_eye
 mod_lavacow:entities/parasite_jungle
 ancientwarfare:chests/peasant_low_value
 ancientwarfare:chests/lizardman
+ebwizardry:entities/ice_wraith
 ancientwarfare:chests/compat/harvestcraft/harvestcraft_shop_bakery
 twilightforest:structures/basement/basement
 minecraft:entities/snowman
@@ -580,8 +581,8 @@ ancientwarfare:chests/village_church
 ancientwarfare:chests/hobbit
 twilightforest:structures/aurora_cache/aurora_cache
 iceandfire:dread_lich
-primitivemobs:entities/goblin
 ancientspellcraft:chests/dungeon_additions
+primitivemobs:entities/goblin
 minecraft:chests/stronghold_library
 minecraft:empty
 quark:entities/frog

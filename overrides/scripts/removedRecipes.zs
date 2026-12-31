@@ -7,6 +7,7 @@ furnace.remove(<minecraft:gold_nugget>);
 furnace.remove(<minecraft:iron_nugget>);
 furnace.remove(<dungeontactics:dungeon_glass>);
 furnace.remove(<dungeontactics:silver_nugget>);
+furnace.remove(<dungeontactics:silver_ingot>);
 
 recipes.remove(<waystones:waystone>);
 recipes.remove(<soulbottle:enderpearl_bottle>);
@@ -45,6 +46,7 @@ recipes.remove(<iceandfire:dragon_meal>);
 recipes.remove(<iceandfire:sickly_dragon_meal>);
 recipes.remove(<disenchanter:disenchantmenttable>);
 recipes.remove(<dungeontactics:silver_ingot>);
+recipes.remove(<dungeontactics:silver_block>);
 recipes.remove(<dungeontactics:steel_ingot>);
 recipes.remove(<ebwizardry:large_mana_flask>);
 recipes.remove(<mod_lavacow:goldenheart>);
