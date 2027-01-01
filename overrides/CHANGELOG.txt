@@ -1,3 +1,11 @@
+Version 8.1
+
+- Added Aether, Twilight Forest, Erebus, Betweenlands, Anu Lair, Treasure Room (Anu), and Pocket (Ancientspellcraft) to Death Note dimension list
+- Added some items to the blocks that can be replaced by graves
+- Added dimension information in minimap details by default
+- Removed some unused mod entries for valid bookshelf items in charm config
+- Updated tips to say grave instead of corpse since we replaced that mod already
+
 Version 8.0
 
 === PREVIOUS WORLDS ARE INCOMPATIBLE ===
